@@ -19,7 +19,7 @@ Location of the file: `/usr/local/bin/`
 
 Setup script (creates the file with its content and sets permissions):
 
-Note: requires sudo
+Note: requires root session in terminal
 
 ```bash
 #!/bin/bash
